@@ -1,0 +1,9 @@
+# Node / build artifacts (if you expand later)
+node_modules/
+dist/
+.vite/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
